@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}หน้าแรก - Love Shop{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">ร้านค้าออนไลน์</p>
+    <h1>ขายของสไตล์มินิมอล พร้อมข้อมูลสินค้า ภาพ และราคา</h1>
+    <p class="description">แนะนำสินค้าคุณภาพ ออกแบบเรียบหรู เหมาะกับคนที่กำลังมองหาไอเท็มของขวัญและของแต่งบ้าน</p>
+    <div class="actions">
+      <a class="button primary" href="/products">ดูสินค้า</a>
+      <a class="button secondary" href="/about">เกี่ยวกับร้าน</a>
+    </div>
+  </div>
+  <div class="hero-preview">
+    <div class="product-preview">
+      <img src="https://picsum.photos/seed/shop1/620/480" alt="สินค้าแนะนำ">
+      <div class="preview-copy">
+        <strong>สินค้าขายดี</strong>
+        <span>เพิ่มเรื่องราวให้ของขวัญคุณ</span>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Love Shop{% endblock %}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page-shell header-inner">
+        <a class="brand" href="/">Love Shop</a>
+        <nav class="nav-links">
+          <a href="/">หน้าแรก</a>
+          <a href="/products">สินค้า</a>
+          <a href="/about">เกี่ยวกับ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell page-content">
+      {% block content %}{% endblock %}
+    </main>
+  </body>
+</html>

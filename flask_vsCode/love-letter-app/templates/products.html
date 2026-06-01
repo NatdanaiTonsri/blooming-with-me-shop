@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}สินค้า - Love Shop{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">คอลเลกชันสินค้า</p>
+    <h1>สินค้าแนะนำสำหรับให้ของขวัญและแต่งบรรยากาศ</h1>
+    <p class="description">เลือกดูสินค้าคุณภาพสูง เน้นดีไซน์มินิมอลและรูปภาพสวยงาม พร้อมราคาที่ชัดเจนสำหรับทุกความต้องการ</p>
+  </div>
+</section>
+
+<section class="product-grid">
+  {% for product in products %}
+  <article class="product-card">
+    <div class="product-image" style="background-image: url('{{ product.image }}')"></div>
+    <div class="product-copy">
+      <p class="product-tag">{{ product.tag }}</p>
+      <h2>{{ product.name }}</h2>
+      <p class="product-description">{{ product.description }}</p>
+      <div class="product-meta">
+        <span class="price">{{ product.price }}</span>
+        <a class="button secondary" href="/about">ดูรายละเอียด</a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}
